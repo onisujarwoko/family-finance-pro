@@ -1,0 +1,17 @@
+{
+  "name": "Family Finance Pro — Manajemen Keuangan Keluarga",
+  "short_name": "FamilyFinance",
+  "description": "Atur pemasukan, pengeluaran, anggaran, tabungan, dana darurat, cicilan, dan uang saku keluarga.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#181A20",
+  "theme_color": "#E21221",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%23181A20'/%3E%3Crect x='14' y='14' width='164' height='164' rx='32' fill='%23321920' stroke='%23E21221' stroke-width='8'/%3E%3Ctext x='96' y='128' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='98' fill='%23FFFFFF'%3EF%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
